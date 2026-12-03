@@ -1,0 +1,4 @@
+1|test/motor_2048_test.dart|lib/logica/motor_2048.dart
+2|test/grid_test.dart|lib/logica/grid.dart
+3|test/motor_juego_test.dart|lib/logica/motor_juego.dart
+4|*|
