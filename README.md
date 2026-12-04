@@ -85,6 +85,21 @@ Ronda 10 y prueba de integración: puntaje, ficha nueva solo si el movimiento de
 ## App corriendo en el emulador
 
 <!-- APP_INICIO -->
+Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
+
+**La app abierta en el emulador**
+
+<img src="capturas/app/00_emulador.png" width="380">
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="capturas/app/01_partida_nueva.png" width="230"><br>Partida nueva | <img src="capturas/app/02_despues_de_deslizar.png" width="230"><br>Despues de deslizar | <img src="capturas/app/03_todos_los_sabores.png" width="230"><br>Todos los sabores |
+| <img src="capturas/app/04_independencia_lograda.png" width="230"><br>Independencia lograda | <img src="capturas/app/05_fin_del_juego.png" width="230"><br>Fin del juego |   |
+
+**La prueba de integraci&oacute;n ejecutada desde el cmd**
+
+![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
+
 <!-- APP_FIN -->
 
 ---
